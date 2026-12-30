@@ -14,7 +14,7 @@ if not os.environ.get("DRY"):
 
 res = root / "main/src/yourvpn/res"
 (res / "drawable-nodpi").mkdir(parents=True, exist_ok=True)
-(res / "drawable-nodpi/shahg.xml").write_text('<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval"><solid android:color="#14B8A6"/><size android:width="48dp" android:height="48dp"/></shape>\n')
+(res / "drawable-nodpi/shahg.xml").write_text('<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48"><path android:fillColor="#14B8A6" android:pathData="M24,0a24,24 0,1 0,0.01 0z"/></vector>\n')
 
 ui = root / "main/src/yourvpn/java/com/yourvpn/app/ui"
 # Teal dark theme
